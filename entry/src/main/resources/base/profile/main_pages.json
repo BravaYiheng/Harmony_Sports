@@ -1,0 +1,16 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/CategoryPage",
+    "pages/SummaryPage",
+    "pages/ActivityDetailPage",
+    "pages/UpdateTarget",
+    "pages/TrainingPracticePage",
+    "pages/MedalPage",
+    "pages/AllMedalsPage",
+    "pages/StepDetailPage",
+    "pages/RunningDetailPage",
+    "pages/CyclingDetailPage",
+    "pages/MindfulnessDetailPage"
+  ]
+}
